@@ -1,0 +1,4 @@
+Revisao em 29/11/2026
+Sintaxe e linguagem Python 3.10: 10 arquivos aprovados.
+Nenhuma senha da instancia local nos arquivos da entrega.
+Links relativos dos documentos conferidos.
