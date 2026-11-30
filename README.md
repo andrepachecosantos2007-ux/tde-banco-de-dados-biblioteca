@@ -2,8 +2,6 @@
 
 Nesse projeto, a gente fez um sistema de biblioteca com Python e MySQL. Pelo menu no terminal, dá para cadastrar autores, livros e leitores, fazer empréstimos, registrar devoluções e reservar livros.
 
-Falta o reenvio da pasta `src` para abrir o programa pelo repositório. A parte SQL já foi integrada.
-
 ## Equipe
 
 | Nome | Matrícula | E-mail |
