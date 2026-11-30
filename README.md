@@ -12,7 +12,7 @@ Falta o reenvio da pasta `src` para abrir o programa pelo repositório. A parte 
 | Cristhian Alves Rezende | 25199795 | cristhian.arezende@cest.edu.br |
 | Isaías Ferreira de Souza | 25193616 | isais.fsouza@cest.edu.br |
 
-Eu fiquei responsável pela estrutura do banco, pela carga de dados, pela segurança, pelos índices e pela organização do projeto. O Cris ficou responsável pelo código em Python, com a conexão, o menu e os cadastros. O Isaías ficou responsável pelas views, procedures, funções, trigger, consultas e testes SQL.
+Eu (André) fiquei responsável pela estrutura do banco, pela carga de dados, pela segurança, pelos índices e pela organização do projeto. O Cris ficou responsável pelo código em Python, com a conexão, o menu e os cadastros. O Isaías ficou responsável pelas views, procedures, funções, trigger, consultas e testes SQL.
 
 ## Banco de dados
 
