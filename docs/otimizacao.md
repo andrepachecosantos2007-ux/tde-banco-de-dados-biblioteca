@@ -47,7 +47,6 @@ Os índices ocupam espaço e também precisam ser atualizados quando os dados mu
 
 - [EXPLAIN e tempos antes](evidencias/explain_antes.md).
 - [EXPLAIN e tempos depois](evidencias/explain_depois.md).
-- [Resultado das 13 consultas](evidencias/consultas.txt).
 
 Para repetir a comparação do começo, crie o banco com os scripts 01 a 06 e faça a primeira medição antes de rodar o 08. Se os índices já estiverem criados, essa execução não serve como resultado de antes.
 
