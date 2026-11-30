@@ -28,7 +28,7 @@ Usamos nove tabelas. A tabela `livro_autor` liga os livros aos autores e guarda 
 
 Use MySQL 8.0 ou superior e Python 3.10 ou superior.
 
-1. Abra o MySQL Workbench com uma conta administradora. Execute os arquivos da pasta `sql` do **01 ao 06**, um por vez, na ordem. No arquivo **06**, escolha duas senhas e coloque nos lugares indicados antes de executar.
+1. Abra o MySQL Workbench com uma conta administradora. Execute os arquivos da pasta `sql` do **01 ao 06**, um por vez, na ordem. No arquivo **06**, escolha as senhas das duas contas do banco e coloque nos lugares indicados antes de executar.
 2. Na pasta do projeto, faça uma cópia de `.env.example` com o nome `.env`. Preencha assim:
 
 ```dotenv
@@ -63,5 +63,3 @@ No Workbench, os outros arquivos servem para:
 | `10_explain.sql` e `08_indices.sql` | Rodar o **10**, guardar o resultado, rodar o **08** e repetir o **10** para comparar antes e depois dos índices. |
 
 A multa é de R$ 1,50 por dia de atraso. A reserva registra o interesse no livro, sem separar uma cópia. Categorias, editoras, autores de cada livro e exemplares são organizados pelos scripts SQL.
-
-Os testes locais foram feitos com apoio de IA e as saídas foram preservadas nos arquivos de evidências. Também testei no meu terminal a consulta do catálogo e o cadastro e a exclusão de um autor.
