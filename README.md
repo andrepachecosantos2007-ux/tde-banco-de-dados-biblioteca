@@ -22,7 +22,7 @@ Usamos nove tabelas. A tabela `livro_autor` liga os livros aos autores e guarda 
 
 - [Dicionário de dados e modelo lógico/físico](docs/dicionario_dados.md): campos, regras, cardinalidades, 3FN e exclusões.
 - [Otimização](docs/otimizacao.md): comparação de três consultas e justificativa dos índices.
-- [Resultados dos testes](docs/evidencias/versao_simplificada.txt): saídas reais, incluindo as tentativas inválidas.
+- [Resultados dos testes](docs/evidencias/resultados_testes.txt): saídas reais, incluindo as tentativas inválidas.
 
 ## Como instalar
 
